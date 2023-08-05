@@ -7,3 +7,6 @@ https://www.ibm.com/support/pages/how-display-hexadecimal-using-cobol
 
 
 https://www.ibm.com/docs/en/iis/9.1?topic=tables-ebcdic-ascii
+
+
+[Entendendo o comp 3 cobol](https://gist.github.com/leodutra/7705c27c742c93e6b0be)
