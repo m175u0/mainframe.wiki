@@ -13,3 +13,6 @@ https://www.ibm.com/docs/en/iis/9.1?topic=tables-ebcdic-ascii
 
 
 [IBM z/Architecture Reference Summary](https://www.ibm.com/support/pages/sites/default/files/2021-05/SA22-7871-10.pdf)
+
+
+[Extended Binary Coded Decimal Interchange Code](https://en.wikipedia.org/wiki/EBCDIC)
