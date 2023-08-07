@@ -16,3 +16,7 @@ https://www.ibm.com/docs/en/iis/9.1?topic=tables-ebcdic-ascii
 
 
 [Extended Binary Coded Decimal Interchange Code](https://en.wikipedia.org/wiki/EBCDIC)
+
+## Database
+
+https://www.ibm.com/docs/en/db2-for-zos/12?topic=cursor-examples-fetching-rows-by-using-cursors
