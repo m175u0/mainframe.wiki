@@ -23,3 +23,7 @@ https://www.ibm.com/docs/en/db2-for-zos/12?topic=cursor-cursors
 
 
 https://www.ibm.com/docs/en/db2-for-zos/12?topic=cursor-examples-fetching-rows-by-using-cursors
+
+## Integração
+
+https://www.ibm.com/docs/en/i/7.2?topic=programs-cobol-java-data-types
