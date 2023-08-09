@@ -19,10 +19,13 @@ https://www.ibm.com/docs/en/iis/9.1?topic=tables-ebcdic-ascii
 
 ## Database
 
+https://www.ibm.com/docs/en/db2-for-zos/11?topic=elements-data-types
+
 https://www.ibm.com/docs/en/db2-for-zos/12?topic=cursor-cursors
 
 
 https://www.ibm.com/docs/en/db2-for-zos/12?topic=cursor-examples-fetching-rows-by-using-cursors
+
 
 ## Integração
 
