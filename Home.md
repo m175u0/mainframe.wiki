@@ -17,6 +17,11 @@ https://www.ibm.com/docs/en/iis/9.1?topic=tables-ebcdic-ascii
 
 [Extended Binary Coded Decimal Interchange Code](https://en.wikipedia.org/wiki/EBCDIC)
 
+## Numeric Data
+
+https://www.ibm.com/docs/en/cobol-zos/6.1?topic=data-examples-numeric-internal-representation
+
+
 ## Database
 
 https://www.ibm.com/docs/en/db2-for-zos/11?topic=elements-data-types
